@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-08T05:40:12.827Z",
+  "lastUpdated": "2026-11-15T05:58:02.713Z",
   "count": 259,
   "source": "DOAJ API + Curated Top-Tier List (IEEE, ACM, Nature, SCOAP3, Diamond OA)",
   "journals": [
@@ -5678,31 +5678,6 @@
     {
       "id": "199",
       "type": "journal",
-      "title": "Integrative Medicine Research",
-      "abbreviation": "IMR",
-      "publisher": "Elsevier",
-      "issn": "2213-4220",
-      "indexing": [
-        "Scopus",
-        "WoS",
-        "SCI"
-      ],
-      "quartile": "Q1",
-      "domain": "Biomedical / Medicine",
-      "subDomains": [
-        "Miscellaneous systems and treatments"
-      ],
-      "apc": "Free",
-      "url": "https://www.sciencedirect.com/journal/integrative-medicine-research",
-      "publisher_country": "NL",
-      "aims": "Aims and scope not available.",
-      "keywords": [
-        "Miscellaneous systems and treatments"
-      ]
-    },
-    {
-      "id": "200",
-      "type": "journal",
       "title": "Bartın Orman Fakültesi Dergisi",
       "abbreviation": "Journal of Bartin Faculty of Forestry",
       "publisher": "Bartın Üniversitesi (Bartin University)",
@@ -5726,7 +5701,7 @@
       ]
     },
     {
-      "id": "201",
+      "id": "200",
       "type": "journal",
       "title": "Acta Medica Alanya",
       "abbreviation": "AMA",
@@ -5751,7 +5726,7 @@
       ]
     },
     {
-      "id": "202",
+      "id": "201",
       "type": "journal",
       "title": "British and American Studies",
       "abbreviation": "B.A.S.",
@@ -5776,7 +5751,7 @@
       ]
     },
     {
-      "id": "203",
+      "id": "202",
       "type": "journal",
       "title": "Liquid Blackness",
       "abbreviation": "Journal of Aesthetics and Black Studies",
@@ -5803,7 +5778,7 @@
       ]
     },
     {
-      "id": "204",
+      "id": "203",
       "type": "journal",
       "title": "Milky Way Scientific Journal",
       "abbreviation": "MWSJ",
@@ -5830,7 +5805,7 @@
       ]
     },
     {
-      "id": "205",
+      "id": "204",
       "type": "journal",
       "title": "Kiri-Kerê",
       "abbreviation": "K",
@@ -5857,7 +5832,7 @@
       ]
     },
     {
-      "id": "206",
+      "id": "205",
       "type": "journal",
       "title": "Επιθεώρηση Κοινωνικών Ερευνών",
       "abbreviation": "Greek Review of Social Research",
@@ -5882,7 +5857,7 @@
       ]
     },
     {
-      "id": "207",
+      "id": "206",
       "type": "journal",
       "title": "International Aquatic Research",
       "abbreviation": "IAR",
@@ -5907,7 +5882,7 @@
       ]
     },
     {
-      "id": "208",
+      "id": "207",
       "type": "journal",
       "title": "СибСкрипт",
       "abbreviation": "SibScript",
@@ -5932,7 +5907,7 @@
       ]
     },
     {
-      "id": "209",
+      "id": "208",
       "type": "journal",
       "title": "Ibérica",
       "abbreviation": "I",
@@ -5959,7 +5934,7 @@
       ]
     },
     {
-      "id": "210",
+      "id": "209",
       "type": "journal",
       "title": "Momento",
       "abbreviation": "M",
@@ -5984,7 +5959,7 @@
       ]
     },
     {
-      "id": "211",
+      "id": "210",
       "type": "journal",
       "title": "Materials and Devices",
       "abbreviation": "MAD",
@@ -6011,7 +5986,7 @@
       ]
     },
     {
-      "id": "212",
+      "id": "211",
       "type": "journal",
       "title": "Ricerche di S/Confine",
       "abbreviation": "RDS",
@@ -6040,7 +6015,7 @@
       ]
     },
     {
-      "id": "213",
+      "id": "212",
       "type": "journal",
       "title": "Texto Poético",
       "abbreviation": "TP",
@@ -6067,7 +6042,7 @@
       ]
     },
     {
-      "id": "214",
+      "id": "213",
       "type": "journal",
       "title": "Journal of Financial Therapy",
       "abbreviation": "JOFT",
@@ -6092,7 +6067,7 @@
       ]
     },
     {
-      "id": "215",
+      "id": "214",
       "type": "journal",
       "title": "Sociální studia",
       "abbreviation": "Social Studies",
@@ -6117,7 +6092,7 @@
       ]
     },
     {
-      "id": "216",
+      "id": "215",
       "type": "journal",
       "title": "Neuphilologische Mitteilungen",
       "abbreviation": "NM",
@@ -6142,7 +6117,7 @@
       ]
     },
     {
-      "id": "217",
+      "id": "216",
       "type": "journal",
       "title": "Autopsy and Case Reports",
       "abbreviation": "AACR",
@@ -6169,7 +6144,7 @@
       ]
     },
     {
-      "id": "218",
+      "id": "217",
       "type": "journal",
       "title": "Медицина и биотехнологии",
       "abbreviation": "Medicine and Biotechnology",
@@ -6194,7 +6169,7 @@
       ]
     },
     {
-      "id": "219",
+      "id": "218",
       "type": "journal",
       "title": "Journal of Human and Work",
       "abbreviation": "Is ve Insan Dergisi",
@@ -6219,7 +6194,7 @@
       ]
     },
     {
-      "id": "220",
+      "id": "219",
       "type": "journal",
       "title": "Sociedad y Ambiente",
       "abbreviation": "SYA",
@@ -6244,7 +6219,7 @@
       ]
     },
     {
-      "id": "221",
+      "id": "220",
       "type": "journal",
       "title": "Studia Universitatis Babeş-Bolyai: Educatio Artis Gymnasticae",
       "abbreviation": "SUBEAG",
@@ -6269,7 +6244,7 @@
       ]
     },
     {
-      "id": "222",
+      "id": "221",
       "type": "journal",
       "title": "Veterinary Integrative Sciences",
       "abbreviation": "VIS",
@@ -6292,7 +6267,7 @@
       ]
     },
     {
-      "id": "223",
+      "id": "222",
       "type": "journal",
       "title": "Nordic Journal of Transitions, Careers and Guidance",
       "abbreviation": "NJOTCAG",
@@ -6317,7 +6292,7 @@
       ]
     },
     {
-      "id": "224",
+      "id": "223",
       "type": "journal",
       "title": "Jurnal Sejarah Citra Lekha",
       "abbreviation": "JSCL",
@@ -6342,7 +6317,7 @@
       ]
     },
     {
-      "id": "225",
+      "id": "224",
       "type": "journal",
       "title": "Modern Medicine",
       "abbreviation": "Medicina Moderna",
@@ -6367,7 +6342,7 @@
       ]
     },
     {
-      "id": "226",
+      "id": "225",
       "type": "journal",
       "title": "Southern Journal of Engineering Education",
       "abbreviation": "SJEE",
@@ -6392,7 +6367,7 @@
       ]
     },
     {
-      "id": "227",
+      "id": "226",
       "type": "journal",
       "title": "Temps d'Educació",
       "abbreviation": "TD",
@@ -6417,7 +6392,7 @@
       ]
     },
     {
-      "id": "228",
+      "id": "227",
       "type": "journal",
       "title": "Iranian Journal of Language Teaching Research",
       "abbreviation": "IJOLTR",
@@ -6442,7 +6417,7 @@
       ]
     },
     {
-      "id": "229",
+      "id": "228",
       "type": "journal",
       "title": "Argentinian Journal of Respiratory and Physical Therapy",
       "abbreviation": "AJORAPT",
@@ -6465,7 +6440,7 @@
       ]
     },
     {
-      "id": "230",
+      "id": "229",
       "type": "journal",
       "title": "Journal of Mechanical Ventilation",
       "abbreviation": "JOMV",
@@ -6492,7 +6467,7 @@
       ]
     },
     {
-      "id": "231",
+      "id": "230",
       "type": "journal",
       "title": "Dermatology Practical & Conceptual",
       "abbreviation": "DP&C",
@@ -6517,7 +6492,7 @@
       ]
     },
     {
-      "id": "232",
+      "id": "231",
       "type": "journal",
       "title": "Slovenska Literatura",
       "abbreviation": "Slovak Literature",
@@ -6540,7 +6515,7 @@
       ]
     },
     {
-      "id": "233",
+      "id": "232",
       "type": "journal",
       "title": "Linguistics",
       "abbreviation": "L",
@@ -6565,7 +6540,7 @@
       ]
     },
     {
-      "id": "234",
+      "id": "233",
       "type": "journal",
       "title": "ACTA Apicola Brasilica",
       "abbreviation": "AAB",
@@ -6592,7 +6567,7 @@
       ]
     },
     {
-      "id": "235",
+      "id": "234",
       "type": "journal",
       "title": "Journal of Agricultural Research",
       "abbreviation": "JAR",
@@ -6617,7 +6592,7 @@
       ]
     },
     {
-      "id": "236",
+      "id": "235",
       "type": "journal",
       "title": "Revista Catalana de Dret Públic",
       "abbreviation": "Catalan Journal of Public Law",
@@ -6644,7 +6619,7 @@
       ]
     },
     {
-      "id": "237",
+      "id": "236",
       "type": "journal",
       "title": "Journal of Literary Education",
       "abbreviation": "JLE",
@@ -6671,7 +6646,7 @@
       ]
     },
     {
-      "id": "238",
+      "id": "237",
       "type": "journal",
       "title": "İletişim Kuram ve Araştırma Dergisi",
       "abbreviation": "Communication Theory & Research",
@@ -6696,7 +6671,7 @@
       ]
     },
     {
-      "id": "239",
+      "id": "238",
       "type": "journal",
       "title": "Revista de la Facultad de Medicina Veterinaria y de Zootecnia",
       "abbreviation": "RDLFDMVYDZ",
@@ -6721,7 +6696,7 @@
       ]
     },
     {
-      "id": "240",
+      "id": "239",
       "type": "journal",
       "title": "Journal of Electrical Systems and Information Technology",
       "abbreviation": "JOESAIT",
@@ -6748,7 +6723,7 @@
       ]
     },
     {
-      "id": "241",
+      "id": "240",
       "type": "journal",
       "title": "Talía",
       "abbreviation": "Revista de Estudios Teatrales",
@@ -6773,7 +6748,7 @@
       ]
     },
     {
-      "id": "242",
+      "id": "241",
       "type": "journal",
       "title": "ReS Futurae",
       "abbreviation": "ReS Futurae: Revue d'Études sur la Science-Fiction",
@@ -6798,7 +6773,7 @@
       ]
     },
     {
-      "id": "243",
+      "id": "242",
       "type": "journal",
       "title": "Studies in Applied Linguistics & TESOL",
       "abbreviation": "SALT",
@@ -6825,7 +6800,7 @@
       ]
     },
     {
-      "id": "244",
+      "id": "243",
       "type": "journal",
       "title": "Pensum",
       "abbreviation": "P",
@@ -6850,7 +6825,7 @@
       ]
     },
     {
-      "id": "245",
+      "id": "244",
       "type": "journal",
       "title": "Italian Journal of Prevention Diagnostic and Therapeutic Medicine",
       "abbreviation": "IJOPDATM",
@@ -6877,7 +6852,7 @@
       ]
     },
     {
-      "id": "246",
+      "id": "245",
       "type": "journal",
       "title": "Vojnotehnički Glasnik",
       "abbreviation": "Military Technical Courier",
@@ -6902,7 +6877,7 @@
       ]
     },
     {
-      "id": "247",
+      "id": "246",
       "type": "journal",
       "title": "Open Geomechanics",
       "abbreviation": "OG",
@@ -6927,7 +6902,7 @@
       ]
     },
     {
-      "id": "248",
+      "id": "247",
       "type": "journal",
       "title": "SRAI Journal of Linguistics and Social Sciences",
       "abbreviation": "SJOLASS",
@@ -6952,7 +6927,7 @@
       ]
     },
     {
-      "id": "249",
+      "id": "248",
       "type": "journal",
       "title": "مطالعات بنیادین تمدن نوین اسلامی",
       "abbreviation": "Scientific Journal of New Islamic Civilization Fundamental Studies",
@@ -6977,7 +6952,7 @@
       ]
     },
     {
-      "id": "250",
+      "id": "249",
       "type": "journal",
       "title": "Studies in Christian-Jewish Relations",
       "abbreviation": "SICR",
@@ -7004,7 +6979,7 @@
       ]
     },
     {
-      "id": "251",
+      "id": "250",
       "type": "journal",
       "title": "Folia Historica Cracoviensia",
       "abbreviation": "FHC",
@@ -7031,7 +7006,7 @@
       ]
     },
     {
-      "id": "252",
+      "id": "251",
       "type": "journal",
       "title": "Revista Quebracho",
       "abbreviation": "RQ",
@@ -7056,7 +7031,7 @@
       ]
     },
     {
-      "id": "253",
+      "id": "252",
       "type": "journal",
       "title": "Brocar. Cuadernos de investigación histórica",
       "abbreviation": "BCDIH",
@@ -7081,7 +7056,7 @@
       ]
     },
     {
-      "id": "254",
+      "id": "253",
       "type": "journal",
       "title": "Déméter",
       "abbreviation": "Déméter: Théories & Pratiques Artistiques Contemporaines",
@@ -7106,7 +7081,7 @@
       ]
     },
     {
-      "id": "255",
+      "id": "254",
       "type": "journal",
       "title": "Daluang",
       "abbreviation": "Daluang: Journal of Library and Information Science",
@@ -7129,7 +7104,7 @@
       ]
     },
     {
-      "id": "256",
+      "id": "255",
       "type": "journal",
       "title": "e-Journal of Nondestructive Testing",
       "abbreviation": "eJNDT",
@@ -7154,7 +7129,7 @@
       ]
     },
     {
-      "id": "257",
+      "id": "256",
       "type": "journal",
       "title": "European Journal of Turkish Studies",
       "abbreviation": "EJTS",
@@ -7179,7 +7154,7 @@
       ]
     },
     {
-      "id": "258",
+      "id": "257",
       "type": "journal",
       "title": "Peregrinations",
       "abbreviation": "P",
@@ -7206,7 +7181,7 @@
       ]
     },
     {
-      "id": "259",
+      "id": "258",
       "type": "journal",
       "title": "Quid 16",
       "abbreviation": "Revista Quid 16: Revista del Área de Estudios Urbanos",
@@ -7228,6 +7203,29 @@
       "keywords": [
         "Cities. Urban geography",
         "Human settlements. Communities"
+      ]
+    },
+    {
+      "id": "259",
+      "type": "journal",
+      "title": "آینده‌پژوهی دفاعی",
+      "abbreviation": "Defensive Future Studies",
+      "publisher": "Command and Staff University",
+      "issn": "2588-428X",
+      "indexing": [
+        "Scopus"
+      ],
+      "quartile": "Q4",
+      "domain": "Science",
+      "subDomains": [
+        "Military Science"
+      ],
+      "apc": "Free",
+      "url": "http://www.dfsr.ir/?lang=fa",
+      "publisher_country": "IR",
+      "aims": "Aims and scope not available.",
+      "keywords": [
+        "Military Science"
       ]
     }
   ]
